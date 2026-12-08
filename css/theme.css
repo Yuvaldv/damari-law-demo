@@ -36,12 +36,12 @@ mark.hl { color: inherit; }
 .hero .btn--solid { background: var(--paper); color: var(--ink); }
 .hero__scroll { position: absolute; bottom: 20px; left: 50%; translate: -50% 0; font-size: 13.5px; color: rgba(255,255,255,.5); white-space: nowrap; }
 
-.desk { justify-self: center; align-self: center; margin-top: 2vh; perspective: 1500px; perspective-origin: 50% 20%; width: min(92%, 450px, calc((100svh - 250px) * .735)); }
+.desk { justify-self: center; align-self: center; margin-top: 2vh; perspective: 1500px; perspective-origin: 50% 20%; container-type: inline-size; width: min(92%, 450px, calc((100svh - 250px) * .735)); }
 .letter { position: relative; aspect-ratio: 1 / 1.36; padding: 9% 9% 7%; background: linear-gradient(170deg, #fbf8f1, #efe8d8); color: #2b2d33; border-radius: 2px;
   box-shadow: 0 2px 0 rgba(255,255,255,.6) inset, 0 calc(10px + var(--rise, 0) * 40px) calc(20px + var(--rise, 0) * 60px) rgba(0,0,0,.55);
   transform-origin: 50% 100%;
   transform: translateY(calc((1 - var(--rise, 0)) * 26%)) rotateX(calc((1 - var(--rise, 0)) * 62deg)) rotateZ(calc(-16deg + var(--rise, 0) * 13deg)) scale(calc(.84 + var(--rise, 0) * .16));
-  display: flex; flex-direction: column; gap: 3.2%; font-size: clamp(11px, 1.05vw, 15px); }
+  display: flex; flex-direction: column; gap: 3.2%; font-size: 3.3cqw; }
 .letter::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
   background: radial-gradient(120% 70% at 20% 0%, rgba(255, 214, 150, calc(.25 * var(--rise, 0))), transparent 60%), repeating-linear-gradient(0deg, rgba(0,0,0,.012) 0 2px, transparent 2px 4px); }
 .letter__head { display: flex; align-items: center; gap: 4%; padding-bottom: 5%; border-bottom: 1.5px solid #2b2d33; margin-bottom: 2%; }
@@ -151,7 +151,6 @@ mark.hl { color: inherit; }
   .hero h1 { font-size: clamp(40px, 11.5vw, 64px); }
   .hero__cta { margin-top: 16px; }
   .desk { width: min(72%, 310px, calc((100svh - 360px) * .74)); margin-top: 8px; }
-  .letter { font-size: clamp(8.5px, 2.6vw, 11.5px); }
   .stamp { bottom: 13%; left: 12%; }
   .stamp b { font-size: 3.1em; }
 }
